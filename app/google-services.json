@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176403163153",
+    "project_id": "app-tp-6",
+    "storage_bucket": "app-tp-6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176403163153:android:6666a275e5dd707c7a29b0",
+        "android_client_info": {
+          "package_name": "br.unisanta.appfirebase.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgDBQlJqhZs0HJzz40JJaQjZI7Q1fBIHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
